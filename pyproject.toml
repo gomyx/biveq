@@ -1,0 +1,4 @@
+[project]
+name = "biveq"
+version = "0.1.0"
+description = "biveq - layer count for Dockerfiles, in Python"
